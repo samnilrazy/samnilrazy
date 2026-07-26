@@ -1,1 +1,20 @@
 
+feafs
+sf
+se
+f
+sefg
+s
+g
+seg
+s
+g
+sg
+r
+gs
+r
+gs
+rg
+sr
+gs
+rg

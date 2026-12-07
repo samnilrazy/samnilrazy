@@ -1,11 +1,17 @@
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://github-stats-extended.vercel.app/api?username=samnilrazy&theme=dark&show_icons=true">
-    <img align="right" width="50%" src="https://github-stats-extended.vercel.app/api?username=samnilrazy&theme=dark&show_icons=true">
-</picture>
 
 -   :pencil2: Java / Javascript / C++ / C# / Python
-
 ---
+
+<table>
+  <tr>
+    <td width="32%">
+      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=samnilrazy&theme=radical" />
+    </td>
+    <td width="68%">
+      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=samnilrazy&theme=radical&show_icons=true" />
+    </td>
+  </tr>
+</table>
 
 ### :sparkles: [My Friends](src/getTopFollowers.py)
 

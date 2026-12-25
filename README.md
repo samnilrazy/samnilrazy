@@ -37,7 +37,7 @@
 <!--END_SECTION:top-followers-->
 ---
 
-### :eyes: Visitor Counter
+<h3 align="center">:eyes: Visitor Counter</h3>
 
 <p align="center">
   <img src="https://count.getloli.com/@samnilrazy?name=samnilrazy&theme=rule34&padding=6&offset=0&align=center&scale=1&pixelated=1&darkmode=0" />
